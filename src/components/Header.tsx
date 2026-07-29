@@ -41,7 +41,7 @@ export default function Header({ onViewResume }: { onViewResume: () => void }) {
             DANIEL BASSEY
           </a>
           <p className="text-[10px] font-mono font-bold uppercase tracking-[0.18em] text-brand-400">
-            Analytics & Cloud Architect
+            Data Scientist & Cloud Analyst
           </p>
         </div>
 
