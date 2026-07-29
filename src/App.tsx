@@ -71,7 +71,7 @@ export default function App() {
 
                 <div className="space-y-4 max-w-xl text-[#E2E8F0]">
                   <p className="font-sans text-[#E2E8F0]/80 text-sm md:text-base leading-relaxed">
-                    Hi, I’m <strong className="text-white font-bold">Daniel Bassey</strong>. I am a versatile and results-driven professional with expertise as a Data Analyst, Cloud Data Analyst, and Business Intelligence Analyst. My passion lies in transforming raw data into meaningful insights that drive decision-making and business growth. With a strong foundation in data analytics, cloud platforms, and BI tools, I excel in uncovering trends, optimizing processes, and delivering actionable recommendations.
+                    Hi, I’m <strong className="text-white font-bold">Daniel Bassey</strong>. I am a versatile and results-driven professional with expertise as a Data Scientist/Analyst, Cloud Data Analyst, and Business Intelligence Analyst. My passion lies in transforming raw data into meaningful insights that drive decision-making and business growth. With a strong foundation in data analytics, cloud platforms, and BI tools, I excel in uncovering trends, optimizing processes, and delivering actionable recommendations.
                   </p>
 
                   <div className="space-y-2 pt-2">
@@ -111,7 +111,7 @@ export default function App() {
               >
                 <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1E293B] border border-white/5 rounded shadow-sm">
                   <span className="p-1 bg-brand-500/10 text-brand-300 rounded"><Database className="h-3.5 w-3.5" /></span>
-                  Data Analyst
+                  Data Scientist/Analyst
                 </div>
                 <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1E293B] border border-white/5 rounded shadow-sm">
                   <span className="p-1 bg-brand-500/10 text-brand-300 rounded"><Cloud className="h-3.5 w-3.5" /></span>
