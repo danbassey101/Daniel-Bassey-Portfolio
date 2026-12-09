@@ -71,7 +71,7 @@ export default function App() {
 
                 <div className="space-y-4 max-w-xl text-[#E2E8F0]">
                   <p className="font-sans text-[#E2E8F0]/80 text-sm md:text-base leading-relaxed">
-                    Hi, I’m <strong className="text-white font-bold">Daniel Bassey</strong>. I am a versatile and results-driven professional with expertise as a Data Scientist/Analyst, Cloud Data Analyst, and Business Intelligence Analyst. My passion lies in transforming raw data into meaningful insights that drive decision-making and business growth. With a strong foundation in data analytics, cloud platforms, and BI tools, I excel in uncovering trends, optimizing processes, and delivering actionable recommendations.
+                    Hi, I’m <strong className="text-white font-bold">Daniel Bassey</strong>. I am a versatile and results-driven professional with expertise as a Data Scientist/Analyst, Analytics Engineer, and Business Intelligence Analyst. My passion lies in transforming raw data into meaningful insights that drive decision-making and business growth. With a strong foundation in data analytics, cloud platforms, and BI tools, I excel in uncovering trends, optimizing processes, and delivering actionable recommendations.
                   </p>
 
                   <div className="space-y-2 pt-2">
