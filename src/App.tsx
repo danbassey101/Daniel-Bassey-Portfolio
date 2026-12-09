@@ -111,11 +111,11 @@ export default function App() {
               >
                 <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1E293B] border border-white/5 rounded shadow-sm">
                   <span className="p-1 bg-brand-500/10 text-brand-300 rounded"><Database className="h-3.5 w-3.5" /></span>
-                  Data Scientist/Analyst
+                  Data Analyst
                 </div>
                 <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1E293B] border border-white/5 rounded shadow-sm">
                   <span className="p-1 bg-brand-500/10 text-brand-300 rounded"><Cloud className="h-3.5 w-3.5" /></span>
-                  Cloud Data Analyst
+                  Analytics Engineer
                 </div>
                 <div className="flex items-center gap-2 px-3.5 py-2 bg-[#1E293B] border border-white/5 rounded shadow-sm">
                   <span className="p-1 bg-brand-500/10 text-brand-300 rounded"><TrendingUp className="h-3.5 w-3.5" /></span>
